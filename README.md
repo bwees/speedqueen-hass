@@ -43,6 +43,9 @@ Each machine gets its own device, linked to the room, with two sensors:
 | Status | `available`, `in_use`, `network_error`, … plus machine details as attributes |
 | Time remaining | Minutes left in the running cycle, unknown when the machine is idle |
 
+The room device also carries a diagnostic **Live updates** binary sensor showing
+whether the status stream is currently connected.
+
 Devices are named after the machine kind and its room number, so a room looks like:
 
 ```
@@ -56,9 +59,18 @@ Haas Hall
 The name the API itself reports (`Machine Node - 5`) is kept on the status sensor as
 the `machine_name` attribute.
 
-Machines are polled every 30 seconds.
+## How updates arrive
 
-### Example automation
+Status is pushed, not polled. The integration subscribes to the room's topic on the
+Speed Queen websocket and updates entities the moment a machine changes, reconnecting
+with backoff if the connection drops.
+
+The websocket only carries status payloads — they have no machine name or
+washer/dryer flag — so the machine roster still comes from the REST API. That roster
+is re-fetched every 30 minutes, which is what picks up machines added to or removed
+from the room; it is not what keeps their status current.
+
+## Example automation
 
 ```yaml
 automation:

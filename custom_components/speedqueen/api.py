@@ -7,7 +7,7 @@ from typing import Any
 
 from aiohttp import ClientError, ClientResponse, ClientSession
 
-from .models import Machine, Room, Session
+from .models import Credentials, Machine, Room, Session
 
 _LOGGER = logging.getLogger(__name__)
 
@@ -48,12 +48,14 @@ class SpeedQueenClient:
         session: ClientSession,
         device_id: str,
         *,
+        credentials: Credentials | None = None,
         token: str | None = None,
         organization_id: str | None = None,
     ) -> None:
         """Initialise the client, optionally resuming an existing session."""
         self._session = session
         self._device_id = device_id
+        self._credentials = credentials
         self._token = token
         self._organization_id = organization_id
 
@@ -62,16 +64,29 @@ class SpeedQueenClient:
         """The current session token, if logged in."""
         return self._token
 
-    async def async_login(
-        self, country_code: str, phone: str, password: str
-    ) -> Session:
+    async def async_token(self, *, renew: bool = False) -> str:
+        """Return a usable session token, logging in when one is needed."""
+        if renew:
+            self._token = None
+        if self._token is None:
+            if self._credentials is None:
+                raise SpeedQueenAuthError("No stored credentials to log in with")
+            await self.async_login(self._credentials)
+        return self._token
+
+    async def async_login(self, credentials: Credentials | None = None) -> Session:
         """Exchange credentials for a session token."""
-        code, area_code, number = split_phone_number(country_code, phone)
+        credentials = credentials or self._credentials
+        if credentials is None:
+            raise SpeedQueenAuthError("No stored credentials to log in with")
+        code, area_code, number = split_phone_number(
+            credentials.country_code, credentials.phone
+        )
         payload = {
             "telecomInternationalCode": code,
             "telecomAreaCode": area_code,
             "telecomContactNumber": number,
-            "password": password,
+            "password": credentials.password,
             "littleDuck": self._device_id,
         }
         response = await self._request("POST", "/auth/login", json=payload)
@@ -84,6 +99,7 @@ class SpeedQueenClient:
 
         accounts = data.get("accounts") or [{}]
         organization = data.get("organization") or {}
+        self._credentials = credentials
         self._token = token
         self._organization_id = str(organization.get("id") or "")
         return Session(

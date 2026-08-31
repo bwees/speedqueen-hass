@@ -13,7 +13,10 @@ from custom_components.speedqueen.api import (
     SpeedQueenError,
     split_phone_number,
 )
+from custom_components.speedqueen.models import Credentials
 from homeassistant.helpers.aiohttp_client import async_get_clientsession
+
+CREDENTIALS = Credentials(country_code="1", phone="4124204723", password="hunter2")
 
 
 @pytest.mark.parametrize(
@@ -38,7 +41,7 @@ async def test_login_returns_session(aioclient_mock, hass, login_payload) -> Non
     )
     client = SpeedQueenClient(async_get_clientsession(hass), "device-id")
 
-    session = await client.async_login("1", "4124204723", "hunter2")
+    session = await client.async_login(CREDENTIALS)
 
     assert session.token == "a-token"
     assert session.organization_id == "1162106"
@@ -59,7 +62,7 @@ async def test_login_without_token_header_fails(
     client = SpeedQueenClient(async_get_clientsession(hass), "device-id")
 
     with pytest.raises(SpeedQueenAuthError):
-        await client.async_login("1", "4124204723", "hunter2")
+        await client.async_login(CREDENTIALS)
 
 
 async def test_bad_credentials_raise_auth_error(aioclient_mock, hass) -> None:
@@ -71,7 +74,7 @@ async def test_bad_credentials_raise_auth_error(aioclient_mock, hass) -> None:
     client = SpeedQueenClient(async_get_clientsession(hass), "device-id")
 
     with pytest.raises(SpeedQueenAuthError):
-        await client.async_login("1", "4124204723", "nope")
+        await client.async_login(Credentials("1", "4124204723", "nope"))
 
 
 async def test_server_error_raises_api_error(aioclient_mock, hass) -> None:

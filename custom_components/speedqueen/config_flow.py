@@ -33,7 +33,7 @@ from .const import (
     DEFAULT_COUNTRY_CODE,
     DOMAIN,
 )
-from .models import Room, Session
+from .models import Credentials, Room, Session
 
 _LOGGER = logging.getLogger(__name__)
 
@@ -169,9 +169,11 @@ class SpeedQueenConfigFlow(ConfigFlow, domain=DOMAIN):
         )
         try:
             self._session = await client.async_login(
-                self._credentials[CONF_COUNTRY_CODE],
-                self._credentials[CONF_PHONE],
-                self._credentials[CONF_PASSWORD],
+                Credentials(
+                    country_code=self._credentials[CONF_COUNTRY_CODE],
+                    phone=self._credentials[CONF_PHONE],
+                    password=self._credentials[CONF_PASSWORD],
+                )
             )
             self._rooms = await client.async_get_rooms(self._session.geo_boundary_id)
         except SpeedQueenAuthError:

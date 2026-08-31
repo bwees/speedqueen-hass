@@ -121,3 +121,42 @@ def test_room_full_name_avoids_repeating_the_location() -> None:
         == "Aston Hall NW - FL 1"
     )
     assert Room("3", "Basement", "Briggs Hall").full_name == "Briggs Hall - Basement"
+
+
+def test_with_status_applies_a_websocket_payload(
+    machines_payload, websocket_events
+) -> None:
+    """A pushed status payload updates the live fields but not the metadata."""
+    machine = Machine.from_json(machines_payload[7])
+    event = next(e for e in websocket_events if e["machineId"] == machine.id)
+
+    updated = machine.with_status(event["data"])
+
+    assert updated.name == machine.name
+    assert updated.is_dryer
+    assert updated.serial_number == machine.serial_number
+    assert updated.remaining_seconds == event["data"]["remainingSeconds"]
+    assert updated.status == event["data"]["statusId"]
+
+
+def test_with_machine_status_replaces_only_that_machine(
+    machines_payload, websocket_events
+) -> None:
+    """Pushing a status leaves every other machine untouched."""
+    room = build_room(machines_payload)
+    event = websocket_events[1]
+
+    updated = room.with_machine_status(event["machineId"], event["data"])
+
+    assert updated is not room
+    changed = next(m for m in updated.machines if m.id == event["machineId"])
+    assert changed.remaining_seconds == event["data"]["remainingSeconds"]
+    unchanged = [m for m in updated.machines if m.id != event["machineId"]]
+    assert unchanged == [m for m in room.machines if m.id != event["machineId"]]
+
+
+def test_with_machine_status_ignores_unknown_machines(machines_payload) -> None:
+    """A machine missing from the roster is left for the next refresh."""
+    room = build_room(machines_payload)
+
+    assert room.with_machine_status("9999999", {"statusId": "IN_USE"}) is room

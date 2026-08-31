@@ -16,10 +16,10 @@ from homeassistant.const import UnitOfTime
 from homeassistant.core import HomeAssistant, callback
 from homeassistant.helpers.device_registry import DeviceInfo
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
-from homeassistant.helpers.update_coordinator import CoordinatorEntity
 
-from .const import CONF_ROOM_NAME, DOMAIN
+from .const import DOMAIN
 from .coordinator import SpeedQueenConfigEntry, SpeedQueenCoordinator
+from .entity import SpeedQueenEntity
 from .models import Machine, RoomData
 
 PARALLEL_UPDATES = 0
@@ -106,23 +106,6 @@ async def async_setup_entry(
 
     _async_add_new_machines()
     entry.async_on_unload(coordinator.async_add_listener(_async_add_new_machines))
-
-
-class SpeedQueenEntity(CoordinatorEntity[SpeedQueenCoordinator]):
-    """Base entity carrying the room device information."""
-
-    _attr_has_entity_name = True
-
-    def __init__(self, coordinator: SpeedQueenCoordinator) -> None:
-        """Initialise the entity for the coordinator's room."""
-        super().__init__(coordinator)
-        self._room_name = coordinator.config_entry.data[CONF_ROOM_NAME]
-        self._attr_device_info = DeviceInfo(
-            identifiers={(DOMAIN, coordinator.room_id)},
-            name=self._room_name,
-            manufacturer="Speed Queen",
-            model="Laundry Room",
-        )
 
 
 class RoomStatSensor(SpeedQueenEntity, SensorEntity):

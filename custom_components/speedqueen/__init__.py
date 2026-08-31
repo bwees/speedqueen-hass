@@ -7,13 +7,13 @@ from homeassistant.core import HomeAssistant
 
 from .coordinator import SpeedQueenConfigEntry, SpeedQueenCoordinator
 
-PLATFORMS = [Platform.SENSOR]
+PLATFORMS = [Platform.BINARY_SENSOR, Platform.SENSOR]
 
 
 async def async_setup_entry(hass: HomeAssistant, entry: SpeedQueenConfigEntry) -> bool:
     """Set up Speed Queen from a config entry."""
     coordinator = SpeedQueenCoordinator(hass, entry)
-    await coordinator.async_config_entry_first_refresh()
+    await coordinator.async_start()
     entry.runtime_data = coordinator
     await hass.config_entries.async_forward_entry_setups(entry, PLATFORMS)
     return True

@@ -2,11 +2,27 @@
 
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from typing import Any, Self
 
 STATUS_AVAILABLE = "AVAILABLE"
 STATUS_IN_USE = "IN_USE"
+
+
+def parse_status(status: dict[str, Any]) -> dict[str, Any]:
+    """Read the live fields out of a machine status payload.
+
+    The REST roster nests this under ``currentStatus`` and the websocket sends
+    it as the ``data`` of a ``MACHINE_STATUS`` event; both use the same shape.
+    """
+    display = (status.get("displayStatus") or {}).get("values") or []
+    return {
+        "status": str(status.get("statusId") or "UNKNOWN"),
+        "remaining_seconds": status.get("remainingSeconds"),
+        "is_door_open": bool(status.get("isDoorOpen")),
+        "link_quality": status.get("linkQualityIndicator"),
+        "display_text": " ".join(part.strip() for part in display) or None,
+    }
 
 
 @dataclass(frozen=True, slots=True)
@@ -63,12 +79,14 @@ class Machine:
         """
         return self.remaining_seconds if self.is_running else None
 
+    def with_status(self, status: dict[str, Any]) -> Self:
+        """Return this machine carrying a newer status payload."""
+        return replace(self, **parse_status(status))
+
     @classmethod
     def from_json(cls, data: dict[str, Any]) -> Self:
         """Build a machine from a /rooms/{id}/machines list entry."""
-        status = data.get("currentStatus") or {}
         machine_type = data.get("machineType") or {}
-        display = (status.get("displayStatus") or {}).get("values") or []
         return cls(
             id=str(data["id"]),
             name=data.get("machineName") or f"Machine {data.get('machineNumber')}",
@@ -78,11 +96,7 @@ class Machine:
             serial_number=data.get("serialNumber"),
             is_washer=bool(data.get("isWasher")),
             is_dryer=bool(data.get("isDryer")),
-            status=str(status.get("statusId") or "UNKNOWN"),
-            remaining_seconds=status.get("remainingSeconds"),
-            is_door_open=bool(status.get("isDoorOpen")),
-            link_quality=status.get("linkQualityIndicator"),
-            display_text=" ".join(part.strip() for part in display) or None,
+            **parse_status(data.get("currentStatus") or {}),
         )
 
 
@@ -100,6 +114,15 @@ class Room:
         if not self.location_name or self.name.startswith(self.location_name):
             return self.name
         return f"{self.location_name} - {self.name}"
+
+
+@dataclass(frozen=True, slots=True)
+class Credentials:
+    """The Speed Queen app login for one account."""
+
+    country_code: str
+    phone: str
+    password: str
 
 
 @dataclass(frozen=True, slots=True)
@@ -146,3 +169,19 @@ class RoomData:
             if machine.time_remaining is not None
         ]
         return min(running) if running else None
+
+    def with_machine_status(self, machine_id: str, status: dict[str, Any]) -> RoomData:
+        """Return the room with one machine's status replaced.
+
+        Returns itself when the machine is unknown; a machine added since the
+        last roster refresh has no name or kind yet, so it is picked up by the
+        next refresh instead.
+        """
+        if not any(machine.id == machine_id for machine in self.machines):
+            return self
+        return RoomData(
+            machines=tuple(
+                machine.with_status(status) if machine.id == machine_id else machine
+                for machine in self.machines
+            )
+        )

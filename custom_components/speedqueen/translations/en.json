@@ -38,12 +38,29 @@
   },
   "entity": {
     "sensor": {
-      "washers_available": { "name": "Washers available" },
-      "dryers_available": { "name": "Dryers available" },
-      "next_washer": { "name": "Next washer available in" },
-      "next_dryer": { "name": "Next dryer available in" },
-      "machine_status": { "name": "Status" },
-      "time_remaining": { "name": "Time remaining" }
+      "washers_available": {
+        "name": "Washers available"
+      },
+      "dryers_available": {
+        "name": "Dryers available"
+      },
+      "next_washer": {
+        "name": "Next washer available in"
+      },
+      "next_dryer": {
+        "name": "Next dryer available in"
+      },
+      "machine_status": {
+        "name": "Status"
+      },
+      "time_remaining": {
+        "name": "Time remaining"
+      }
+    },
+    "binary_sensor": {
+      "stream_connected": {
+        "name": "Live updates"
+      }
     }
   }
 }

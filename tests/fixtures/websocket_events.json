@@ -1,0 +1,602 @@
+[
+ {
+  "eventType": "MACHINE_STATUS",
+  "topic": "room:8173",
+  "machineId": "1556163",
+  "ts": 1788136347,
+  "data": {
+   "id": "1556163",
+   "linkQualityIndicator": 61,
+   "statusId": "NETWORK_ERROR",
+   "canRestart": false,
+   "selectedCycle": {
+    "id": 4,
+    "name": "MEDIUM"
+   },
+   "selectedModifier": {
+    "id": 0
+   },
+   "uuid": "4e9cfdce-90c5-4cae-8fd0-019a4f4c88e1",
+   "createdAt": "2026-05-23T21:16:23.431000",
+   "remainingSeconds": 3600,
+   "remainingVend": 0,
+   "isDoorOpen": false,
+   "topoffFullyDisabled": true,
+   "canTopOff": false,
+   "topOffVend": 25,
+   "topOffTime": 300,
+   "displayStatus": {
+    "id": "0",
+    "values": [
+     "5tArt "
+    ],
+    "times": [
+     1000
+    ]
+   },
+   "microType": 0,
+   "roomId": "8173",
+   "gatewayName": "4198da23ea3ac3c1d31c05a1b98bc19a",
+   "controlId": "59287427974012932",
+   "receivedAt": "2026-05-23T21:16:23.431000"
+  }
+ },
+ {
+  "eventType": "MACHINE_STATUS",
+  "topic": "room:8173",
+  "machineId": "1556157",
+  "ts": 1788136347,
+  "data": {
+   "id": "1556157",
+   "linkQualityIndicator": 61,
+   "statusId": "IN_USE",
+   "canRestart": false,
+   "selectedCycle": {
+    "id": 4,
+    "name": "MEDIUM"
+   },
+   "selectedModifier": {
+    "id": 0
+   },
+   "uuid": "a51a33e1-960b-4058-8d61-35732adac066",
+   "createdAt": "2026-08-31T00:31:24.102000",
+   "remainingSeconds": 2069,
+   "remainingVend": 0,
+   "isDoorOpen": false,
+   "topoffFullyDisabled": true,
+   "canTopOff": false,
+   "topOffVend": 25,
+   "topOffTime": 300,
+   "displayStatus": {
+    "id": "0",
+    "values": [
+     "    35"
+    ],
+    "times": [
+     1000
+    ]
+   },
+   "microType": 0,
+   "roomId": "8173",
+   "gatewayName": "4198da23ea3ac3c1d31c05a1b98bc19a",
+   "controlId": "88914649252732932",
+   "receivedAt": "2026-08-31T00:31:24.102000"
+  }
+ },
+ {
+  "eventType": "MACHINE_STATUS",
+  "topic": "room:8173",
+  "machineId": "1556156",
+  "ts": 1788136347,
+  "data": {
+   "id": "1556156",
+   "linkQualityIndicator": 57,
+   "statusId": "IN_USE",
+   "canRestart": false,
+   "selectedCycle": {
+    "id": 4,
+    "name": "MEDIUM"
+   },
+   "selectedModifier": {
+    "id": 0
+   },
+   "uuid": "bb72fdad-46ee-4b69-ba32-c8dfd5db25bd",
+   "createdAt": "2026-08-31T00:32:24.893000",
+   "remainingSeconds": 963,
+   "remainingVend": 0,
+   "isDoorOpen": false,
+   "topoffFullyDisabled": true,
+   "canTopOff": false,
+   "topOffVend": 25,
+   "topOffTime": 300,
+   "displayStatus": {
+    "id": "0",
+    "values": [
+     "    17"
+    ],
+    "times": [
+     1000
+    ]
+   },
+   "microType": 0,
+   "roomId": "8173",
+   "gatewayName": "4198da23ea3ac3c1d31c05a1b98bc19a",
+   "controlId": "59732382290911236",
+   "receivedAt": "2026-08-31T00:32:24.893000"
+  }
+ },
+ {
+  "eventType": "MACHINE_STATUS",
+  "topic": "room:8173",
+  "machineId": "1556158",
+  "ts": 1788136347,
+  "data": {
+   "id": "1556158",
+   "linkQualityIndicator": 60,
+   "statusId": "IN_USE",
+   "canRestart": false,
+   "selectedCycle": {
+    "id": 2,
+    "name": "NORMAL_WARM"
+   },
+   "selectedModifier": {
+    "id": 0,
+    "name": "LIGHT"
+   },
+   "uuid": "e4db588c-4e9b-4d31-89f9-892b040da82c",
+   "createdAt": "2026-08-31T00:32:18.380000",
+   "remainingSeconds": 1559,
+   "remainingVend": 0,
+   "isDoorOpen": false,
+   "topoffFullyDisabled": true,
+   "canTopOff": false,
+   "topOffVend": 0,
+   "topOffTime": 0,
+   "displayStatus": {
+    "id": "0",
+    "values": [
+     "    :26"
+    ],
+    "times": [
+     1000
+    ]
+   },
+   "microType": 0,
+   "roomId": "8173",
+   "gatewayName": "4198da23ea3ac3c1d31c05a1b98bc19a",
+   "controlId": "89340598338887684",
+   "receivedAt": "2026-08-31T00:32:18.380000"
+  }
+ },
+ {
+  "eventType": "MACHINE_STATUS",
+  "topic": "room:8173",
+  "machineId": "1556160",
+  "ts": 1788136347,
+  "data": {
+   "id": "1556160",
+   "linkQualityIndicator": 65,
+   "statusId": "IN_USE",
+   "canRestart": false,
+   "selectedCycle": {
+    "id": 3,
+    "name": "NORMAL_COLD"
+   },
+   "selectedModifier": {
+    "id": 0,
+    "name": "LIGHT"
+   },
+   "uuid": "7c73832a-9609-4b2f-ba38-a4c47b4d484f",
+   "createdAt": "2026-08-31T00:32:22.589000",
+   "remainingSeconds": 1433,
+   "remainingVend": 0,
+   "isDoorOpen": false,
+   "topoffFullyDisabled": true,
+   "canTopOff": false,
+   "topOffVend": 0,
+   "topOffTime": 0,
+   "displayStatus": {
+    "id": "0",
+    "values": [
+     "    24"
+    ],
+    "times": [
+     1000
+    ]
+   },
+   "microType": 0,
+   "roomId": "8173",
+   "gatewayName": "4198da23ea3ac3c1d31c05a1b98bc19a",
+   "controlId": "59723886845140996",
+   "receivedAt": "2026-08-31T00:32:22.589000"
+  }
+ },
+ {
+  "eventType": "MACHINE_STATUS",
+  "topic": "room:8173",
+  "machineId": "1556164",
+  "ts": 1788136347,
+  "data": {
+   "id": "1556164",
+   "linkQualityIndicator": 54,
+   "statusId": "IN_USE",
+   "canRestart": false,
+   "selectedCycle": {
+    "id": 4,
+    "name": "MEDIUM"
+   },
+   "selectedModifier": {
+    "id": 0
+   },
+   "uuid": "292ab877-5b28-4d98-8309-df8b1a6dd5ea",
+   "createdAt": "2026-08-31T00:32:25.022000",
+   "remainingSeconds": 1103,
+   "remainingVend": 0,
+   "isDoorOpen": false,
+   "topoffFullyDisabled": true,
+   "canTopOff": false,
+   "topOffVend": 25,
+   "topOffTime": 300,
+   "displayStatus": {
+    "id": "0",
+    "values": [
+     "    19"
+    ],
+    "times": [
+     1000
+    ]
+   },
+   "microType": 0,
+   "roomId": "8173",
+   "gatewayName": "4198da23ea3ac3c1d31c05a1b98bc19a",
+   "controlId": "89770477321035780",
+   "receivedAt": "2026-08-31T00:32:25.022000"
+  }
+ },
+ {
+  "eventType": "MACHINE_STATUS",
+  "topic": "room:8173",
+  "machineId": "1556159",
+  "ts": 1788136347,
+  "data": {
+   "id": "1556159",
+   "linkQualityIndicator": 59,
+   "statusId": "NETWORK_ERROR",
+   "canRestart": false,
+   "selectedCycle": {
+    "id": 4,
+    "name": "MEDIUM"
+   },
+   "selectedModifier": {
+    "id": 0
+   },
+   "uuid": "e32b8bb6-138d-442b-b545-6bf9eb05d2a1",
+   "createdAt": "2026-06-10T06:05:58.380000",
+   "remainingSeconds": 3600,
+   "remainingVend": 0,
+   "isDoorOpen": false,
+   "topoffFullyDisabled": true,
+   "canTopOff": false,
+   "topOffVend": 25,
+   "topOffTime": 300,
+   "displayStatus": {
+    "id": "0",
+    "values": [
+     "CLo5E",
+     "door"
+    ],
+    "times": [
+     1000,
+     1000
+    ]
+   },
+   "microType": 0,
+   "roomId": "8173",
+   "gatewayName": "4198da23ea3ac3c1d31c05a1b98bc19a",
+   "controlId": "89770498795872260",
+   "receivedAt": "2026-06-10T06:05:58.380000"
+  }
+ },
+ {
+  "eventType": "MACHINE_STATUS",
+  "topic": "room:8173",
+  "machineId": "1556155",
+  "ts": 1788136347,
+  "data": {
+   "id": "1556155",
+   "linkQualityIndicator": 58,
+   "statusId": "AVAILABLE",
+   "canRestart": false,
+   "selectedCycle": {
+    "id": 2,
+    "name": "NORMAL_WARM"
+   },
+   "selectedModifier": {
+    "id": 0,
+    "name": "LIGHT"
+   },
+   "uuid": "6b89dcf1-b088-4254-8368-909547e3ba6b",
+   "createdAt": "2026-08-31T00:10:37.915000",
+   "remainingSeconds": 1808,
+   "remainingVend": 0,
+   "isDoorOpen": false,
+   "topoffFullyDisabled": true,
+   "canTopOff": false,
+   "topOffVend": 0,
+   "topOffTime": 0,
+   "displayStatus": {
+    "id": "0",
+    "values": [
+     "CLo5E",
+     "door"
+    ],
+    "times": [
+     1000,
+     1000
+    ]
+   },
+   "microType": 0,
+   "roomId": "8173",
+   "gatewayName": "4198da23ea3ac3c1d31c05a1b98bc19a",
+   "controlId": "59724011399192580",
+   "receivedAt": "2026-08-31T00:10:37.915000"
+  }
+ },
+ {
+  "eventType": "MACHINE_STATUS",
+  "topic": "room:8173",
+  "machineId": "1556161",
+  "ts": 1788136347,
+  "data": {
+   "id": "1556161",
+   "linkQualityIndicator": 59,
+   "statusId": "IN_USE",
+   "canRestart": false,
+   "selectedCycle": {
+    "id": 3,
+    "name": "NORMAL_COLD"
+   },
+   "selectedModifier": {
+    "id": 0,
+    "name": "LIGHT"
+   },
+   "uuid": "093d88f2-94cd-4c1d-9791-464a0ee02e0b",
+   "createdAt": "2026-08-31T00:31:23.959000",
+   "remainingSeconds": 1684,
+   "remainingVend": 0,
+   "isDoorOpen": false,
+   "topoffFullyDisabled": true,
+   "canTopOff": false,
+   "topOffVend": 0,
+   "topOffTime": 0,
+   "displayStatus": {
+    "id": "0",
+    "values": [
+     "    29"
+    ],
+    "times": [
+     1000
+    ]
+   },
+   "microType": 0,
+   "roomId": "8173",
+   "gatewayName": "4198da23ea3ac3c1d31c05a1b98bc19a",
+   "controlId": "59719720726863876",
+   "receivedAt": "2026-08-31T00:31:23.959000"
+  }
+ },
+ {
+  "eventType": "MACHINE_STATUS",
+  "topic": "room:8173",
+  "machineId": "1556154",
+  "ts": 1788136347,
+  "data": {
+   "id": "1556154",
+   "linkQualityIndicator": 62,
+   "statusId": "AVAILABLE",
+   "canRestart": false,
+   "selectedCycle": {
+    "id": 2,
+    "name": "NORMAL_WARM"
+   },
+   "selectedModifier": {
+    "id": 0,
+    "name": "LIGHT"
+   },
+   "uuid": "5877ae0b-6481-4e45-8d96-e84d1ae2a375",
+   "createdAt": "2026-08-31T00:30:06.580000",
+   "remainingSeconds": 1800,
+   "remainingVend": 0,
+   "isDoorOpen": false,
+   "topoffFullyDisabled": true,
+   "canTopOff": false,
+   "topOffVend": 0,
+   "topOffTime": 0,
+   "displayStatus": {
+    "id": "0",
+    "values": [
+     "CLo5E",
+     "door"
+    ],
+    "times": [
+     1000,
+     1000
+    ]
+   },
+   "microType": 0,
+   "roomId": "8173",
+   "gatewayName": "4198da23ea3ac3c1d31c05a1b98bc19a",
+   "controlId": "89341410087706628",
+   "receivedAt": "2026-08-31T00:30:06.580000"
+  }
+ },
+ {
+  "eventType": "MACHINE_STATUS",
+  "topic": "room:8173",
+  "machineId": "1556162",
+  "ts": 1788136347,
+  "data": {
+   "id": "1556162",
+   "linkQualityIndicator": 62,
+   "statusId": "IN_USE",
+   "canRestart": false,
+   "selectedCycle": {
+    "id": 4,
+    "name": "MEDIUM"
+   },
+   "selectedModifier": {
+    "id": 0
+   },
+   "uuid": "d7c0fbea-1234-4e80-b3fe-2f288da6334d",
+   "createdAt": "2026-08-31T00:31:21.937000",
+   "remainingSeconds": 2142,
+   "remainingVend": 0,
+   "isDoorOpen": false,
+   "topoffFullyDisabled": true,
+   "canTopOff": false,
+   "topOffVend": 25,
+   "topOffTime": 300,
+   "displayStatus": {
+    "id": "0",
+    "values": [
+     "    :36"
+    ],
+    "times": [
+     1000
+    ]
+   },
+   "microType": 0,
+   "roomId": "8173",
+   "gatewayName": "4198da23ea3ac3c1d31c05a1b98bc19a",
+   "controlId": "59733361543454724",
+   "receivedAt": "2026-08-31T00:31:21.937000"
+  }
+ },
+ {
+  "eventType": "MACHINE_STATUS",
+  "topic": "room:8173",
+  "machineId": "1556162",
+  "ts": 1788136402,
+  "data": {
+   "id": "1556162",
+   "linkQualityIndicator": 61,
+   "statusId": "IN_USE",
+   "canRestart": false,
+   "selectedCycle": {
+    "id": 4,
+    "name": "MEDIUM"
+   },
+   "selectedModifier": {
+    "id": 0
+   },
+   "uuid": "7b8fffe3-554e-47bd-8cfd-bc06c176c971",
+   "createdAt": "2026-08-31T00:33:21.870000",
+   "remainingSeconds": 2022,
+   "remainingVend": 0,
+   "isDoorOpen": false,
+   "topoffFullyDisabled": true,
+   "canTopOff": false,
+   "topOffVend": 25,
+   "topOffTime": 300,
+   "displayStatus": {
+    "id": "0",
+    "values": [
+     "    34"
+    ],
+    "times": [
+     1000
+    ]
+   },
+   "microType": 0,
+   "roomId": "8173",
+   "gatewayName": "4198da23ea3ac3c1d31c05a1b98bc19a",
+   "controlId": "59733361543454724",
+   "receivedAt": "2026-08-31T00:33:21.870000"
+  }
+ },
+ {
+  "eventType": "MACHINE_STATUS",
+  "topic": "room:8173",
+  "machineId": "1556157",
+  "ts": 1788136404,
+  "data": {
+   "id": "1556157",
+   "linkQualityIndicator": 63,
+   "statusId": "IN_USE",
+   "canRestart": false,
+   "selectedCycle": {
+    "id": 4,
+    "name": "MEDIUM"
+   },
+   "selectedModifier": {
+    "id": 0
+   },
+   "uuid": "c96383c9-291f-4e6a-a560-b26316edb583",
+   "createdAt": "2026-08-31T00:33:23.965000",
+   "remainingSeconds": 1949,
+   "remainingVend": 0,
+   "isDoorOpen": false,
+   "topoffFullyDisabled": true,
+   "canTopOff": false,
+   "topOffVend": 25,
+   "topOffTime": 300,
+   "displayStatus": {
+    "id": "0",
+    "values": [
+     "    33"
+    ],
+    "times": [
+     1000
+    ]
+   },
+   "microType": 0,
+   "roomId": "8173",
+   "gatewayName": "4198da23ea3ac3c1d31c05a1b98bc19a",
+   "controlId": "88914649252732932",
+   "receivedAt": "2026-08-31T00:33:23.965000"
+  }
+ },
+ {
+  "eventType": "MACHINE_STATUS",
+  "topic": "room:8173",
+  "machineId": "1556161",
+  "ts": 1788136404,
+  "data": {
+   "id": "1556161",
+   "linkQualityIndicator": 55,
+   "statusId": "IN_USE",
+   "canRestart": false,
+   "selectedCycle": {
+    "id": 3,
+    "name": "NORMAL_COLD"
+   },
+   "selectedModifier": {
+    "id": 0,
+    "name": "LIGHT"
+   },
+   "uuid": "d7d6d63f-2f7a-4c56-be2b-ded803ebdaca",
+   "createdAt": "2026-08-31T00:33:24.124000",
+   "remainingSeconds": 1564,
+   "remainingVend": 0,
+   "isDoorOpen": false,
+   "topoffFullyDisabled": true,
+   "canTopOff": false,
+   "topOffVend": 0,
+   "topOffTime": 0,
+   "displayStatus": {
+    "id": "0",
+    "values": [
+     "    27"
+    ],
+    "times": [
+     1000
+    ]
+   },
+   "microType": 0,
+   "roomId": "8173",
+   "gatewayName": "4198da23ea3ac3c1d31c05a1b98bc19a",
+   "controlId": "59719720726863876",
+   "receivedAt": "2026-08-31T00:33:24.124000"
+  }
+ }
+]

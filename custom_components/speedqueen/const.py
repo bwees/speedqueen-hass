@@ -13,4 +13,4 @@ CONF_ROOM_ID = "room_id"
 CONF_ROOM_NAME = "room_name"
 
 DEFAULT_COUNTRY_CODE = "1"
-UPDATE_INTERVAL = timedelta(seconds=30)
+ROSTER_INTERVAL = timedelta(minutes=30)
