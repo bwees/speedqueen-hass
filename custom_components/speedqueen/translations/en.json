@@ -1,0 +1,49 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Speed Queen account",
+        "description": "Sign in with the phone number and password you use in the Speed Queen app.",
+        "data": {
+          "phone": "Phone number",
+          "password": "Password",
+          "country_code": "Country calling code"
+        }
+      },
+      "room": {
+        "title": "Laundry room",
+        "description": "Pick the laundry room to monitor, or type a room ID directly.",
+        "data": {
+          "room_id": "Laundry room"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Speed Queen account",
+        "description": "Your Speed Queen session expired. Sign in again to continue.",
+        "data": {
+          "phone": "Phone number",
+          "password": "Password",
+          "country_code": "Country calling code"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to the Speed Queen service",
+      "invalid_auth": "Invalid phone number or password"
+    },
+    "abort": {
+      "already_configured": "This laundry room is already set up",
+      "reauth_successful": "Re-authentication was successful"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "washers_available": { "name": "Washers available" },
+      "dryers_available": { "name": "Dryers available" },
+      "next_washer": { "name": "Next washer available in" },
+      "next_dryer": { "name": "Next dryer available in" },
+      "machine_status": { "name": "Status" },
+      "time_remaining": { "name": "Time remaining" }
+    }
+  }
+}

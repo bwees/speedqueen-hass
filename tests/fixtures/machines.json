@@ -1,0 +1,911 @@
+[
+ {
+  "id": "1556154",
+  "room": {
+   "id": "8173",
+   "roomName": "Haas Hall"
+  },
+  "isDryer": false,
+  "isActive": true,
+  "isWasher": true,
+  "controlId": "89341410087706628",
+  "createdAt": "2026-05-07T18:20:04.785691",
+  "createdBy": 2,
+  "updatedAt": "2026-05-07T18:20:04.785691",
+  "updatedBy": null,
+  "isExternal": false,
+  "machineName": "Machine Node - 5",
+  "machineType": {
+   "id": "10",
+   "isDryer": false,
+   "isWasher": true,
+   "typeName": "Frontload Washer"
+  },
+  "modelNumber": "SFNNYASP116TW01",
+  "networkNode": "5",
+  "organization": {
+   "id": "1162106",
+   "userRoleType": {
+    "id": "ORGANIZATION_ROUTE_UNIVERSITY"
+   },
+   "organizationName": "Texas A&M University"
+  },
+  "serialNumber": "2206062393",
+  "userRoleType": {
+   "id": "ORGANIZATION_ROUTE_UNIVERSITY"
+  },
+  "machineNumber": "0005",
+  "machineAuditType": {
+   "id": "TITAN_T4",
+   "typeName": "TITAN_T4"
+  },
+  "machineAuditGroupType": {
+   "id": "TITAN",
+   "typeName": "Quantum Gold Pro"
+  },
+  "currentStatus": {
+   "id": "1556154",
+   "linkQualityIndicator": 65,
+   "statusId": "AVAILABLE",
+   "canRestart": false,
+   "selectedCycle": {
+    "id": 3,
+    "name": "NORMAL_COLD"
+   },
+   "selectedModifier": {
+    "id": 0,
+    "name": "LIGHT"
+   },
+   "uuid": "6611bea0-c1d9-4698-81df-f3591144ecdf",
+   "createdAt": "2026-08-30T23:44:36.933000",
+   "remainingSeconds": 1808,
+   "remainingVend": 0,
+   "isDoorOpen": false,
+   "topoffFullyDisabled": true,
+   "canTopOff": false,
+   "topOffVend": 0,
+   "topOffTime": 0,
+   "displayStatus": {
+    "id": "0",
+    "values": [
+     "oPEn  "
+    ],
+    "times": [
+     1000
+    ]
+   },
+   "microType": 0,
+   "roomId": "8173",
+   "gatewayName": "4198da23ea3ac3c1d31c05a1b98bc19a",
+   "controlId": "89341410087706628",
+   "receivedAt": "2026-08-30T23:44:36.933000"
+  },
+  "ordinalValue": 0
+ },
+ {
+  "id": "1556155",
+  "room": {
+   "id": "8173",
+   "roomName": "Haas Hall"
+  },
+  "isDryer": false,
+  "isActive": true,
+  "isWasher": true,
+  "controlId": "59724011399192580",
+  "createdAt": "2026-05-07T18:20:06.586687",
+  "createdBy": 2,
+  "updatedAt": "2026-05-07T18:20:06.586687",
+  "updatedBy": null,
+  "isExternal": false,
+  "machineName": "Machine Node - 1",
+  "machineType": {
+   "id": "10",
+   "isDryer": false,
+   "isWasher": true,
+   "typeName": "Frontload Washer"
+  },
+  "modelNumber": "SFNNYASP116TW01",
+  "networkNode": "1",
+  "organization": {
+   "id": "1162106",
+   "userRoleType": {
+    "id": "ORGANIZATION_ROUTE_UNIVERSITY"
+   },
+   "organizationName": "Texas A&M University"
+  },
+  "serialNumber": "2206064069",
+  "userRoleType": {
+   "id": "ORGANIZATION_ROUTE_UNIVERSITY"
+  },
+  "machineNumber": "0001",
+  "machineAuditType": {
+   "id": "TITAN_T4",
+   "typeName": "TITAN_T4"
+  },
+  "machineAuditGroupType": {
+   "id": "TITAN",
+   "typeName": "Quantum Gold Pro"
+  },
+  "currentStatus": {
+   "id": "1556155",
+   "linkQualityIndicator": 60,
+   "statusId": "IN_USE",
+   "canRestart": false,
+   "selectedCycle": {
+    "id": 2,
+    "name": "NORMAL_WARM"
+   },
+   "selectedModifier": {
+    "id": 0,
+    "name": "LIGHT"
+   },
+   "uuid": "5d553791-8346-4065-ae37-fe406c130108",
+   "createdAt": "2026-08-30T23:53:08.547000",
+   "remainingSeconds": 358,
+   "remainingVend": 0,
+   "isDoorOpen": false,
+   "topoffFullyDisabled": true,
+   "canTopOff": false,
+   "topOffVend": 0,
+   "topOffTime": 0,
+   "displayStatus": {
+    "id": "0",
+    "values": [
+     "    :06"
+    ],
+    "times": [
+     1000
+    ]
+   },
+   "microType": 0,
+   "roomId": "8173",
+   "gatewayName": "4198da23ea3ac3c1d31c05a1b98bc19a",
+   "controlId": "59724011399192580",
+   "receivedAt": "2026-08-30T23:53:08.547000"
+  },
+  "ordinalValue": 1
+ },
+ {
+  "id": "1556161",
+  "room": {
+   "id": "8173",
+   "roomName": "Haas Hall"
+  },
+  "isDryer": false,
+  "isActive": true,
+  "isWasher": true,
+  "controlId": "59719720726863876",
+  "createdAt": "2026-05-07T18:20:14.381909",
+  "createdBy": 2,
+  "updatedAt": "2026-05-07T18:20:14.381909",
+  "updatedBy": null,
+  "isExternal": false,
+  "machineName": "Machine Node - 2",
+  "machineType": {
+   "id": "10",
+   "isDryer": false,
+   "isWasher": true,
+   "typeName": "Frontload Washer"
+  },
+  "modelNumber": "SFNNYASP116TW01",
+  "networkNode": "2",
+  "organization": {
+   "id": "1162106",
+   "userRoleType": {
+    "id": "ORGANIZATION_ROUTE_UNIVERSITY"
+   },
+   "organizationName": "Texas A&M University"
+  },
+  "serialNumber": "2206064873",
+  "userRoleType": {
+   "id": "ORGANIZATION_ROUTE_UNIVERSITY"
+  },
+  "machineNumber": "0002",
+  "machineAuditType": {
+   "id": "TITAN_T4",
+   "typeName": "TITAN_T4"
+  },
+  "machineAuditGroupType": {
+   "id": "TITAN",
+   "typeName": "Quantum Gold Pro"
+  },
+  "currentStatus": {
+   "id": "1556161",
+   "linkQualityIndicator": 56,
+   "statusId": "IN_USE",
+   "canRestart": false,
+   "selectedCycle": {
+    "id": 2,
+    "name": "NORMAL_WARM"
+   },
+   "selectedModifier": {
+    "id": 0,
+    "name": "LIGHT"
+   },
+   "uuid": "700eccb8-127d-4a3d-97c5-1d5d687f9bf7",
+   "createdAt": "2026-08-30T23:52:24.120000",
+   "remainingSeconds": 599,
+   "remainingVend": 0,
+   "isDoorOpen": false,
+   "topoffFullyDisabled": true,
+   "canTopOff": false,
+   "topOffVend": 0,
+   "topOffTime": 0,
+   "displayStatus": {
+    "id": "0",
+    "values": [
+     "    10"
+    ],
+    "times": [
+     1000
+    ]
+   },
+   "microType": 0,
+   "roomId": "8173",
+   "gatewayName": "4198da23ea3ac3c1d31c05a1b98bc19a",
+   "controlId": "59719720726863876",
+   "receivedAt": "2026-08-30T23:52:24.120000"
+  },
+  "ordinalValue": 2
+ },
+ {
+  "id": "1556160",
+  "room": {
+   "id": "8173",
+   "roomName": "Haas Hall"
+  },
+  "isDryer": false,
+  "isActive": true,
+  "isWasher": true,
+  "controlId": "59723886845140996",
+  "createdAt": "2026-05-07T18:20:14.075335",
+  "createdBy": 2,
+  "updatedAt": "2026-05-07T18:20:14.075335",
+  "updatedBy": null,
+  "isExternal": false,
+  "machineName": "Machine Node - 3",
+  "machineType": {
+   "id": "10",
+   "isDryer": false,
+   "isWasher": true,
+   "typeName": "Frontload Washer"
+  },
+  "modelNumber": "SFNNYASP116TW01",
+  "networkNode": "3",
+  "organization": {
+   "id": "1162106",
+   "userRoleType": {
+    "id": "ORGANIZATION_ROUTE_UNIVERSITY"
+   },
+   "organizationName": "Texas A&M University"
+  },
+  "serialNumber": "2206064075",
+  "userRoleType": {
+   "id": "ORGANIZATION_ROUTE_UNIVERSITY"
+  },
+  "machineNumber": "0003",
+  "machineAuditType": {
+   "id": "TITAN_T4",
+   "typeName": "TITAN_T4"
+  },
+  "machineAuditGroupType": {
+   "id": "TITAN",
+   "typeName": "Quantum Gold Pro"
+  },
+  "currentStatus": {
+   "id": "1556160",
+   "linkQualityIndicator": 66,
+   "statusId": "IN_USE",
+   "canRestart": false,
+   "selectedCycle": {
+    "id": 3,
+    "name": "NORMAL_COLD"
+   },
+   "selectedModifier": {
+    "id": 2,
+    "name": "HEAVY"
+   },
+   "uuid": "b86f9ba9-8ee8-48ee-ac1d-eb41af3ded01",
+   "createdAt": "2026-08-30T23:53:22.556000",
+   "remainingSeconds": 1737,
+   "remainingVend": 0,
+   "isDoorOpen": false,
+   "topoffFullyDisabled": true,
+   "canTopOff": false,
+   "topOffVend": 0,
+   "topOffTime": 0,
+   "displayStatus": {
+    "id": "0",
+    "values": [
+     "    29"
+    ],
+    "times": [
+     1000
+    ]
+   },
+   "microType": 0,
+   "roomId": "8173",
+   "gatewayName": "4198da23ea3ac3c1d31c05a1b98bc19a",
+   "controlId": "59723886845140996",
+   "receivedAt": "2026-08-30T23:53:22.556000"
+  },
+  "ordinalValue": 3
+ },
+ {
+  "id": "1556158",
+  "room": {
+   "id": "8173",
+   "roomName": "Haas Hall"
+  },
+  "isDryer": false,
+  "isActive": true,
+  "isWasher": true,
+  "controlId": "89340598338887684",
+  "createdAt": "2026-05-07T18:20:11.71644",
+  "createdBy": 2,
+  "updatedAt": "2026-05-07T18:20:11.71644",
+  "updatedBy": null,
+  "isExternal": false,
+  "machineName": "Machine Node - 4",
+  "machineType": {
+   "id": "10",
+   "isDryer": false,
+   "isWasher": true,
+   "typeName": "Frontload Washer"
+  },
+  "modelNumber": "SFNNYASP116TW01",
+  "networkNode": "4",
+  "organization": {
+   "id": "1162106",
+   "userRoleType": {
+    "id": "ORGANIZATION_ROUTE_UNIVERSITY"
+   },
+   "organizationName": "Texas A&M University"
+  },
+  "serialNumber": "2206062404",
+  "userRoleType": {
+   "id": "ORGANIZATION_ROUTE_UNIVERSITY"
+  },
+  "machineNumber": "0004",
+  "machineAuditType": {
+   "id": "TITAN_T4",
+   "typeName": "TITAN_T4"
+  },
+  "machineAuditGroupType": {
+   "id": "TITAN",
+   "typeName": "Quantum Gold Pro"
+  },
+  "currentStatus": {
+   "id": "1556158",
+   "linkQualityIndicator": 54,
+   "statusId": "IN_USE",
+   "canRestart": false,
+   "selectedCycle": {
+    "id": 2,
+    "name": "NORMAL_WARM"
+   },
+   "selectedModifier": {
+    "id": 0,
+    "name": "LIGHT"
+   },
+   "uuid": "f3067329-b5fe-4b7e-a7e6-72f56d8d9a0e",
+   "createdAt": "2026-08-30T23:52:18.331000",
+   "remainingSeconds": 1800,
+   "remainingVend": 0,
+   "isDoorOpen": false,
+   "topoffFullyDisabled": true,
+   "canTopOff": false,
+   "topOffVend": 0,
+   "topOffTime": 0,
+   "displayStatus": {
+    "id": "0",
+    "values": [
+     "E dL1 "
+    ],
+    "times": [
+     1000
+    ]
+   },
+   "microType": 0,
+   "roomId": "8173",
+   "gatewayName": "4198da23ea3ac3c1d31c05a1b98bc19a",
+   "controlId": "89340598338887684",
+   "receivedAt": "2026-08-30T23:52:18.331000"
+  },
+  "ordinalValue": 4
+ },
+ {
+  "id": "1556159",
+  "room": {
+   "id": "8173",
+   "roomName": "Haas Hall"
+  },
+  "isDryer": true,
+  "isActive": true,
+  "isWasher": false,
+  "controlId": "89770498795872260",
+  "createdAt": "2026-05-07T18:20:13.881674",
+  "createdBy": 2,
+  "updatedAt": "2026-05-07T18:20:13.881674",
+  "updatedBy": null,
+  "isExternal": false,
+  "machineName": "Machine Node - 6",
+  "machineType": {
+   "id": "22",
+   "isDryer": true,
+   "isWasher": false,
+   "typeName": "Stack Dryer"
+  },
+  "modelNumber": "SSENYFGS176TW01",
+  "networkNode": "6",
+  "organization": {
+   "id": "1162106",
+   "userRoleType": {
+    "id": "ORGANIZATION_ROUTE_UNIVERSITY"
+   },
+   "organizationName": "Texas A&M University"
+  },
+  "serialNumber": "2206059863",
+  "userRoleType": {
+   "id": "ORGANIZATION_ROUTE_UNIVERSITY"
+  },
+  "machineNumber": "0006",
+  "machineAuditType": {
+   "id": "TITAN_T4",
+   "typeName": "TITAN_T4"
+  },
+  "machineAuditGroupType": {
+   "id": "TITAN",
+   "typeName": "Quantum Gold Pro"
+  },
+  "currentStatus": {
+   "id": "1556159",
+   "linkQualityIndicator": 59,
+   "statusId": "NETWORK_ERROR",
+   "canRestart": false,
+   "selectedCycle": {
+    "id": 4,
+    "name": "MEDIUM"
+   },
+   "selectedModifier": {
+    "id": 0
+   },
+   "uuid": "e32b8bb6-138d-442b-b545-6bf9eb05d2a1",
+   "createdAt": "2026-06-10T06:05:58.380000",
+   "remainingSeconds": 3600,
+   "remainingVend": 0,
+   "isDoorOpen": false,
+   "topoffFullyDisabled": true,
+   "canTopOff": false,
+   "topOffVend": 25,
+   "topOffTime": 300,
+   "displayStatus": {
+    "id": "0",
+    "values": [
+     "CLo5E",
+     "door"
+    ],
+    "times": [
+     1000,
+     1000
+    ]
+   },
+   "microType": 0,
+   "roomId": "8173",
+   "gatewayName": "4198da23ea3ac3c1d31c05a1b98bc19a",
+   "controlId": "89770498795872260",
+   "receivedAt": "2026-06-10T06:05:58.380000"
+  },
+  "ordinalValue": 5
+ },
+ {
+  "id": "1556163",
+  "room": {
+   "id": "8173",
+   "roomName": "Haas Hall"
+  },
+  "isDryer": true,
+  "isActive": true,
+  "isWasher": false,
+  "controlId": "59287427974012932",
+  "createdAt": "2026-05-07T18:20:18.203348",
+  "createdBy": 2,
+  "updatedAt": "2026-05-07T18:20:18.203348",
+  "updatedBy": null,
+  "isExternal": false,
+  "machineName": "Machine Node - 7",
+  "machineType": {
+   "id": "22",
+   "isDryer": true,
+   "isWasher": false,
+   "typeName": "Stack Dryer"
+  },
+  "modelNumber": "SSENYFGS176TW01",
+  "networkNode": "7",
+  "organization": {
+   "id": "1162106",
+   "userRoleType": {
+    "id": "ORGANIZATION_ROUTE_UNIVERSITY"
+   },
+   "organizationName": "Texas A&M University"
+  },
+  "serialNumber": "2206059863",
+  "userRoleType": {
+   "id": "ORGANIZATION_ROUTE_UNIVERSITY"
+  },
+  "machineNumber": "0007",
+  "machineAuditType": {
+   "id": "TITAN_T4",
+   "typeName": "TITAN_T4"
+  },
+  "machineAuditGroupType": {
+   "id": "TITAN",
+   "typeName": "Quantum Gold Pro"
+  },
+  "currentStatus": {
+   "id": "1556163",
+   "linkQualityIndicator": 61,
+   "statusId": "NETWORK_ERROR",
+   "canRestart": false,
+   "selectedCycle": {
+    "id": 4,
+    "name": "MEDIUM"
+   },
+   "selectedModifier": {
+    "id": 0
+   },
+   "uuid": "4e9cfdce-90c5-4cae-8fd0-019a4f4c88e1",
+   "createdAt": "2026-05-23T21:16:23.431000",
+   "remainingSeconds": 3600,
+   "remainingVend": 0,
+   "isDoorOpen": false,
+   "topoffFullyDisabled": true,
+   "canTopOff": false,
+   "topOffVend": 25,
+   "topOffTime": 300,
+   "displayStatus": {
+    "id": "0",
+    "values": [
+     "5tArt "
+    ],
+    "times": [
+     1000
+    ]
+   },
+   "microType": 0,
+   "roomId": "8173",
+   "gatewayName": "4198da23ea3ac3c1d31c05a1b98bc19a",
+   "controlId": "59287427974012932",
+   "receivedAt": "2026-05-23T21:16:23.431000"
+  },
+  "ordinalValue": 6
+ },
+ {
+  "id": "1556157",
+  "room": {
+   "id": "8173",
+   "roomName": "Haas Hall"
+  },
+  "isDryer": true,
+  "isActive": true,
+  "isWasher": false,
+  "controlId": "88914649252732932",
+  "createdAt": "2026-05-07T18:20:09.685545",
+  "createdBy": 2,
+  "updatedAt": "2026-05-07T18:20:09.685545",
+  "updatedBy": null,
+  "isExternal": false,
+  "machineName": "Machine Node - 8",
+  "machineType": {
+   "id": "22",
+   "isDryer": true,
+   "isWasher": false,
+   "typeName": "Stack Dryer"
+  },
+  "modelNumber": "SSENYFGS176TW01",
+  "networkNode": "8",
+  "organization": {
+   "id": "1162106",
+   "userRoleType": {
+    "id": "ORGANIZATION_ROUTE_UNIVERSITY"
+   },
+   "organizationName": "Texas A&M University"
+  },
+  "serialNumber": "2206059868",
+  "userRoleType": {
+   "id": "ORGANIZATION_ROUTE_UNIVERSITY"
+  },
+  "machineNumber": "0008",
+  "machineAuditType": {
+   "id": "TITAN_T4",
+   "typeName": "TITAN_T4"
+  },
+  "machineAuditGroupType": {
+   "id": "TITAN",
+   "typeName": "Quantum Gold Pro"
+  },
+  "currentStatus": {
+   "id": "1556157",
+   "linkQualityIndicator": 55,
+   "statusId": "IN_USE",
+   "canRestart": false,
+   "selectedCycle": {
+    "id": 1,
+    "name": "HIGH"
+   },
+   "selectedModifier": {
+    "id": 0
+   },
+   "uuid": "ab29b02b-3abf-4499-b046-db9524b43ef0",
+   "createdAt": "2026-08-30T23:53:24.084000",
+   "remainingSeconds": 671,
+   "remainingVend": 0,
+   "isDoorOpen": false,
+   "topoffFullyDisabled": true,
+   "canTopOff": false,
+   "topOffVend": 25,
+   "topOffTime": 300,
+   "displayStatus": {
+    "id": "0",
+    "values": [
+     "    :12"
+    ],
+    "times": [
+     1000
+    ]
+   },
+   "microType": 0,
+   "roomId": "8173",
+   "gatewayName": "4198da23ea3ac3c1d31c05a1b98bc19a",
+   "controlId": "88914649252732932",
+   "receivedAt": "2026-08-30T23:53:24.084000"
+  },
+  "ordinalValue": 7
+ },
+ {
+  "id": "1556164",
+  "room": {
+   "id": "8173",
+   "roomName": "Haas Hall"
+  },
+  "isDryer": true,
+  "isActive": true,
+  "isWasher": false,
+  "controlId": "89770477321035780",
+  "createdAt": "2026-05-07T18:20:18.488463",
+  "createdBy": 2,
+  "updatedAt": "2026-05-07T18:20:18.488463",
+  "updatedBy": null,
+  "isExternal": false,
+  "machineName": "Machine Node - 9",
+  "machineType": {
+   "id": "22",
+   "isDryer": true,
+   "isWasher": false,
+   "typeName": "Stack Dryer"
+  },
+  "modelNumber": "SSENYFGS176TW01",
+  "networkNode": "9",
+  "organization": {
+   "id": "1162106",
+   "userRoleType": {
+    "id": "ORGANIZATION_ROUTE_UNIVERSITY"
+   },
+   "organizationName": "Texas A&M University"
+  },
+  "serialNumber": "2206059868",
+  "userRoleType": {
+   "id": "ORGANIZATION_ROUTE_UNIVERSITY"
+  },
+  "machineNumber": "0009",
+  "machineAuditType": {
+   "id": "TITAN_T4",
+   "typeName": "TITAN_T4"
+  },
+  "machineAuditGroupType": {
+   "id": "TITAN",
+   "typeName": "Quantum Gold Pro"
+  },
+  "currentStatus": {
+   "id": "1556164",
+   "linkQualityIndicator": 57,
+   "statusId": "IN_USE",
+   "canRestart": false,
+   "selectedCycle": {
+    "id": 4,
+    "name": "MEDIUM"
+   },
+   "selectedModifier": {
+    "id": 0
+   },
+   "uuid": "8a9b6392-e95e-4451-af2a-bf41e5cd9886",
+   "createdAt": "2026-08-30T23:52:24.859000",
+   "remainingSeconds": 3503,
+   "remainingVend": 0,
+   "isDoorOpen": false,
+   "topoffFullyDisabled": true,
+   "canTopOff": false,
+   "topOffVend": 25,
+   "topOffTime": 300,
+   "displayStatus": {
+    "id": "0",
+    "values": [
+     "    59"
+    ],
+    "times": [
+     1000
+    ]
+   },
+   "microType": 0,
+   "roomId": "8173",
+   "gatewayName": "4198da23ea3ac3c1d31c05a1b98bc19a",
+   "controlId": "89770477321035780",
+   "receivedAt": "2026-08-30T23:52:24.859000"
+  },
+  "ordinalValue": 8
+ },
+ {
+  "id": "1556156",
+  "room": {
+   "id": "8173",
+   "roomName": "Haas Hall"
+  },
+  "isDryer": true,
+  "isActive": true,
+  "isWasher": false,
+  "controlId": "59732382290911236",
+  "createdAt": "2026-05-07T18:20:09.152285",
+  "createdBy": 2,
+  "updatedAt": "2026-05-07T18:20:09.152285",
+  "updatedBy": null,
+  "isExternal": false,
+  "machineName": "Machine Node - 10",
+  "machineType": {
+   "id": "22",
+   "isDryer": true,
+   "isWasher": false,
+   "typeName": "Stack Dryer"
+  },
+  "modelNumber": "SSENYFGS176TW01",
+  "networkNode": "10",
+  "organization": {
+   "id": "1162106",
+   "userRoleType": {
+    "id": "ORGANIZATION_ROUTE_UNIVERSITY"
+   },
+   "organizationName": "Texas A&M University"
+  },
+  "serialNumber": "2207006729",
+  "userRoleType": {
+   "id": "ORGANIZATION_ROUTE_UNIVERSITY"
+  },
+  "machineNumber": "0010",
+  "machineAuditType": {
+   "id": "TITAN_T4",
+   "typeName": "TITAN_T4"
+  },
+  "machineAuditGroupType": {
+   "id": "TITAN",
+   "typeName": "Quantum Gold Pro"
+  },
+  "currentStatus": {
+   "id": "1556156",
+   "linkQualityIndicator": 55,
+   "statusId": "IN_USE",
+   "canRestart": false,
+   "selectedCycle": {
+    "id": 4,
+    "name": "MEDIUM"
+   },
+   "selectedModifier": {
+    "id": 0
+   },
+   "uuid": "f804911b-02dc-46af-94cb-25991241ac7c",
+   "createdAt": "2026-08-30T23:52:24.656000",
+   "remainingSeconds": 3363,
+   "remainingVend": 0,
+   "isDoorOpen": false,
+   "topoffFullyDisabled": true,
+   "canTopOff": false,
+   "topOffVend": 25,
+   "topOffTime": 300,
+   "displayStatus": {
+    "id": "0",
+    "values": [
+     "    57"
+    ],
+    "times": [
+     1000
+    ]
+   },
+   "microType": 0,
+   "roomId": "8173",
+   "gatewayName": "4198da23ea3ac3c1d31c05a1b98bc19a",
+   "controlId": "59732382290911236",
+   "receivedAt": "2026-08-30T23:52:24.656000"
+  },
+  "ordinalValue": 9
+ },
+ {
+  "id": "1556162",
+  "room": {
+   "id": "8173",
+   "roomName": "Haas Hall"
+  },
+  "isDryer": true,
+  "isActive": true,
+  "isWasher": false,
+  "controlId": "59733361543454724",
+  "createdAt": "2026-05-07T18:20:14.656663",
+  "createdBy": 2,
+  "updatedAt": "2026-05-07T18:20:14.656663",
+  "updatedBy": null,
+  "isExternal": false,
+  "machineName": "Machine Node - 11",
+  "machineType": {
+   "id": "22",
+   "isDryer": true,
+   "isWasher": false,
+   "typeName": "Stack Dryer"
+  },
+  "modelNumber": "SSENYFGS176TW01",
+  "networkNode": "11",
+  "organization": {
+   "id": "1162106",
+   "userRoleType": {
+    "id": "ORGANIZATION_ROUTE_UNIVERSITY"
+   },
+   "organizationName": "Texas A&M University"
+  },
+  "serialNumber": "2207006729",
+  "userRoleType": {
+   "id": "ORGANIZATION_ROUTE_UNIVERSITY"
+  },
+  "machineNumber": "0011",
+  "machineAuditType": {
+   "id": "TITAN_T4",
+   "typeName": "TITAN_T4"
+  },
+  "machineAuditGroupType": {
+   "id": "TITAN",
+   "typeName": "Quantum Gold Pro"
+  },
+  "currentStatus": {
+   "id": "1556162",
+   "linkQualityIndicator": 60,
+   "statusId": "IN_USE",
+   "canRestart": false,
+   "selectedCycle": {
+    "id": 4,
+    "name": "MEDIUM"
+   },
+   "selectedModifier": {
+    "id": 0
+   },
+   "uuid": "57d4e003-a7fd-498e-ad03-5ee6875cb701",
+   "createdAt": "2026-08-30T23:53:21.919000",
+   "remainingSeconds": 757,
+   "remainingVend": 0,
+   "isDoorOpen": false,
+   "topoffFullyDisabled": true,
+   "canTopOff": false,
+   "topOffVend": 25,
+   "topOffTime": 300,
+   "displayStatus": {
+    "id": "0",
+    "values": [
+     "    13"
+    ],
+    "times": [
+     1000
+    ]
+   },
+   "microType": 0,
+   "roomId": "8173",
+   "gatewayName": "4198da23ea3ac3c1d31c05a1b98bc19a",
+   "controlId": "59733361543454724",
+   "receivedAt": "2026-08-30T23:53:21.919000"
+  },
+  "ordinalValue": 10
+ }
+]
