@@ -54,6 +54,7 @@ class SpeedQueenCoordinator(DataUpdateCoordinator[RoomData]):
             update_interval=None,
         )
         self.room_id: str = entry.data[CONF_ROOM_ID]
+        self.room_device_id: str | None = None
         self.connected = False
         self.client = SpeedQueenClient(
             async_get_clientsession(hass),

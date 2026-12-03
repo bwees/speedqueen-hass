@@ -9,6 +9,16 @@ from .const import CONF_ROOM_NAME, DOMAIN
 from .coordinator import SpeedQueenCoordinator
 
 
+def room_device_info(coordinator: SpeedQueenCoordinator) -> DeviceInfo:
+    """Device information for the coordinator's laundry room."""
+    return DeviceInfo(
+        identifiers={(DOMAIN, coordinator.room_id)},
+        name=coordinator.config_entry.data[CONF_ROOM_NAME],
+        manufacturer="Speed Queen",
+        model="Laundry Room",
+    )
+
+
 class SpeedQueenEntity(CoordinatorEntity[SpeedQueenCoordinator]):
     """Base entity carrying the room device information."""
 
@@ -18,9 +28,4 @@ class SpeedQueenEntity(CoordinatorEntity[SpeedQueenCoordinator]):
         """Initialise the entity for the coordinator's room."""
         super().__init__(coordinator)
         self._room_name = coordinator.config_entry.data[CONF_ROOM_NAME]
-        self._attr_device_info = DeviceInfo(
-            identifiers={(DOMAIN, coordinator.room_id)},
-            name=self._room_name,
-            manufacturer="Speed Queen",
-            model="Laundry Room",
-        )
+        self._attr_device_info = room_device_info(coordinator)

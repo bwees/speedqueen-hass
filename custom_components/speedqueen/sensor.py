@@ -148,7 +148,7 @@ class MachineSensor(SpeedQueenEntity, SensorEntity):
             manufacturer="Speed Queen",
             model=machine.type_name if machine else None,
             serial_number=machine.serial_number if machine else None,
-            via_device=(DOMAIN, coordinator.room_id),
+            via_device_id=coordinator.room_device_id,
         )
 
     @property
