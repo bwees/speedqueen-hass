@@ -70,8 +70,10 @@ async def test_machines_are_devices_of_the_room(
     await setup_entry(hass, entry)
     registry = dr.async_get(hass)
 
-    room = registry.async_get_device(identifiers={(DOMAIN, "8173")})
-    machine = registry.async_get_device(identifiers={(DOMAIN, "1556154")})
+    room = registry.async_get_device_by_identifier((DOMAIN, "8173"), entry.entry_id)
+    machine = registry.async_get_device_by_identifier(
+        (DOMAIN, "1556154"), entry.entry_id
+    )
 
     assert room.name == "Haas Hall"
     assert machine.name == "Washer 5"
