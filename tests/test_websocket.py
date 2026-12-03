@@ -147,10 +147,10 @@ async def test_reconnects_after_the_server_hangs_up(stream, websocket_events) ->
     server = FakeServer(websocket_events[:1])
 
     statuses, connected = await stream(server)
-    await wait_until(lambda: server.connections >= 3)
+    await wait_until(lambda: len(statuses) >= 3)
 
+    assert server.connections >= 3
     assert connected[:3] == [True, False, True]
-    assert len(statuses) >= 3
 
 
 async def test_rejected_token_is_renewed_on_the_next_attempt(stream) -> None:
